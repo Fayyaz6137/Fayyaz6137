@@ -1,12 +1,14 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello,&nbsp;World!&height=100&section=header"/>
-</p>
-
+![banner](github-profile-banner.png)
 ---
 
 <h2> 👨🏻‍💻 &nbsp;Introduction</h2>
 
-![banner](github-profile-banner.png)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello,&nbsp;World!&height=100&section=header"/>
+</p>
+
+
+
 
 ```yaml
 Name: Fayyaz Hussain Shah
