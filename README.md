@@ -5,7 +5,7 @@
 
 <h2> 👨🏻‍💻 &nbsp;Introduction</h2>
 <p align="center">
-<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=footer&reversal=true&text=Hello+World+%21&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
+<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=header&reversal=true&text=Hello+World+%21&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
 </p>
 <!--
 <p align="center">
@@ -32,6 +32,10 @@ Experience:
    - Software Engineer (Backend & Data) - Alibaba Group (Daraz)
    - Software Engineer (Data & Automation) - JS Bank Ltd
 ```
+
+<p align="center">
+<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=footer&reversal=true&text=&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
+</p>
 
 
 <h2> 🛠️ &nbsp;Tech Stack</h2>
