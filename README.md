@@ -3,7 +3,7 @@
 
 <h2> 👨🏻‍💻 &nbsp;Introduction</h2>
 <p align="center">
-<img src=https://capsule-render.vercel.app/api?type=waving&height=100&color=timeGradient&section=footer&reversal=true&text=Hello+World+%21&textBg=false&fontSize=30&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
+<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=footer&reversal=true&text=Hello+World+%21&textBg=false&fontSize=30&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
 </p>
 <!--
 <p align="center">
