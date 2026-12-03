@@ -69,8 +69,12 @@ Experience:
 
 
 
-
+<p align="center">
+<img src=https://capsule-render.vercel.app/api?type=waving&height=80&color=timeGradient&section=footer&reversal=true&text=&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60 />
+</p>
+<!--
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
   
 </p>
+-->
