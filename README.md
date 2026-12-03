@@ -11,8 +11,8 @@ Name: Fayyaz Hussain Shah
 
 Contact:
 
-     +39 344 409 4736
-     +92 346 305 6137
+  - +39 344 409 4736
+  - +92 346 305 6137
 
 Education:
 
