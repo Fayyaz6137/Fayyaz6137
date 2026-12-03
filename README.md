@@ -1,6 +1,6 @@
-<!--
+
 ![banner](github-profile-banner.png)
--->
+
 ---
 
 <h2> 👨🏻‍💻 &nbsp;Introduction</h2>
